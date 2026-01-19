@@ -1,5 +1,5 @@
-# AI HR Management System 💼
-An advanced HR Dashboard built with Streamlit and Python.
+# AI-Powered Employee Attrition Prediction
+An advanced HR analytics and predictive dashboard built with Streamlit and Python to forecast employee turnover using Machine Learning.
 
 ### Features:
 * **Executive Dashboard:** Real-time workforce metrics.
@@ -30,3 +30,4 @@ To use the **Retention Alerts** feature:
 * **Data Handling:** Pandas & NumPy
 * **Export:** FPDF (PDF Generation)
 * **ML Model:** Scikit-learn (Joblib/PKL)
+
